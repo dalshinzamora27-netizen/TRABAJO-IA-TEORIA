@@ -1,0 +1,5 @@
+,Riego (mm),Días con estrés,Percolación (mm),Rendimiento relativo (%),Recompensa
+Sin riego,0.0,110.8,125.3,51.1,79.8
+Riego fijo 4 mm,600.0,4.8,479.0,99.2,107.2
+Umbral FAO,305.0,15.2,186.5,99.3,130.8
+Actor-Critic,347.9,15.9,230.5,98.7,126.6
