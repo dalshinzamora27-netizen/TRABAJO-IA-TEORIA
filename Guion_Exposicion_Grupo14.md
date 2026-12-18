@@ -110,7 +110,7 @@ Hicimos un programa que **aprende solo a regar la papa**: decide cada día cuán
 > Segundo, el tratamiento de datos permitió armar 116 campañas confiables sin mezclar los datos de entrenamiento y de prueba.
 > Tercero, el agente adaptó el riego al clima de cada estación: más en Pauza, que es más seca, y menos en Vilcashuamán.
 > Como recomendación, agregar pronósticos de lluvia y probar con distintos tipos de suelo.
-> Muchas gracias, quedamos atentos a sus preguntas.
+> Todos los datos, códigos y resultados están en nuestro repositorio de GitHub, indicado en el Anexo A. Muchas gracias, quedamos atentos a sus preguntas.
 
 ---
 
